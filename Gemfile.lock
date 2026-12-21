@@ -45,7 +45,8 @@ GEM
       ruby2_keywords (~> 0.0.5)
     mutex_m (0.2.0)
     ruby2_keywords (0.0.5)
-    sqlite3 (1.7.3-arm64-darwin)
+    sqlite3 (2.10.2-arm64-darwin)
+    sqlite3 (2.10.2-x86_64-linux-gnu)
     timeout (0.4.1)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
@@ -54,6 +55,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-23
+  x86_64-linux
 
 DEPENDENCIES
   byebug
